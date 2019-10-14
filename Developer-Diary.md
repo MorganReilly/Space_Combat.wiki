@@ -10,7 +10,8 @@ Currently following a tutorial for a basic horizontal shooter which I'm slightly
 # Entry 2 - Week 6 - 14 October 2019:
 Have been in touch with both developers involved in project. Ultan has requested a small change for my game in that when the game reaches a certain round the background and music changes. I quite like this change and kinda kicked myself for not thinking of it. Am currently in the process of developing the sprites for him. I have no current changes for Marks game as I am still in basic development of it. Have been in touch about sprites but still no rush. (Note: Have conversations stored in WhatsApp in-case proof on contact is necessary)
 As for current game development.
-I have implemented bullet fire and have restricted the amount the player can fire so as to avoid spamming the keys and also to ease memory usage for the game.
+* I have implemented bullet fire and have restricted the amount the player can fire so as to avoid spamming the keys and also to ease memory usage for the game.
+* I have implemented enemies that are randomly spawned based on a 50/50 chance of being an asteroid or an enemy
 
 ## Next Steps:
 * Text
