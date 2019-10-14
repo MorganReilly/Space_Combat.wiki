@@ -7,8 +7,10 @@ Currently following a tutorial for a basic horizontal shooter which I'm slightly
 * Continue where left off with tutorial (Self-note: 29:00 --> https://www.youtube.com/watch?v=XCOTK-a-1cc)
 * Get in touch with Mark about sprites for game I am currently developing. 
 
-# Entry 2 - Week X - X October 2019:
-Insert text here...
+# Entry 2 - Week 6 - 14 October 2019:
+Have been in touch with both developers involved in project. Ultan has requested a small change for my game in that when the game reaches a certain round the background and music changes. I quite like this change and kinda kicked myself for not thinking of it. Am currently in the process of developing the sprites for him. I have no current changes for Marks game as I am still in basic development of it. Have been in touch about sprites but still no rush. (Note: Have conversations stored in WhatsApp in-case proof on contact is necessary)
+As for current game development.
+I have implemented bullet fire and have restricted the amount the player can fire so as to avoid spamming the keys and also to ease memory usage for the game.
 
 ## Next Steps:
 * Text
