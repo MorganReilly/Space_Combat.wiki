@@ -13,6 +13,14 @@ As for current game development.
 * I have implemented bullet fire and have restricted the amount the player can fire so as to avoid spamming the keys and also to ease memory usage for the game.
 * I have implemented enemies that are randomly spawned based on a 50/50 chance of being an asteroid or an enemy
 
-## Next Steps:
+### Next Steps:
 * Fix collision
 * Score + Health
+
+# Entry X - Week N - Day Month 2019:
+Some text here to replace with an entry...
+
+### Next Steps:
+* Text
+* Text
+
