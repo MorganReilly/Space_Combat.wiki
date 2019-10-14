@@ -14,6 +14,5 @@ As for current game development.
 * I have implemented enemies that are randomly spawned based on a 50/50 chance of being an asteroid or an enemy
 
 ## Next Steps:
-* Text
-* Text
-* Text
+* Fix collision
+* Score + Health
