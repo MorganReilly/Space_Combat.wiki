@@ -1,4 +1,4 @@
-# Space_Combat
+# Space Combat - A Vertical Space Shooter
 * Developer: Morgan Reilly
 * Designer: Mark Ndipenoch
 
