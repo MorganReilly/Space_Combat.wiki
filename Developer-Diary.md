@@ -17,6 +17,13 @@ As for current game development.
 * Fix collision
 * Score + Health
 
+# Entry 3 - Week 6 - 15 October 2019:
+Small update this morning. Spent about 3 to 4 hours debugging between last night and this morning and found my issue. I wrote code for collision but couldn't understand why the enemy spaceship wouldn't enter game-play but the asteroid would. It turns out I may have a tagging issue. When the enemy spaceship spawns it seems to collide with it's own bullet, which means it's out of the game pretty much at spawn. I need to re-evaluate how I want things tagged and go from there.
+
+### Next Steps:
+* Tag each item correctly
+* Implement fix for collision with enemy spaceship
+
 # Entry X - Week N - Day Month 2019:
 Some text here to replace with an entry...
 
