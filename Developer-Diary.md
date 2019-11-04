@@ -32,16 +32,16 @@ Spent a lot of time away from this project trying to get other projects done. Do
 * Collision
 * Full prototype in work
 
-Entry 5 - Week 9 - 4 November 2019:
+# Entry 5 - Week 9 - 4 November 2019:
 Designed my own sprites and glad I did because I'm after finding a lot of bugs after I implemented them. Building up a new level from the ground up because I feel the code base can be better. I think I could abstract things more and I also need to get used to pre-fabing everything I use. 
 
-Next Steps:
+### Next Steps:
 * Build remaining sprites
 
-Entry 6 - Week 9 - 4 November 2019:
+# Entry 6 - Week 9 - 4 November 2019:
 Have fully designed the sprites. Still have the same functionality code but the plan is to start from a better base level this time and to get a single playable level. Need to redo the prefabs but need to look at refactoring some of the code first.
 
-Next Steps:
+### Next Steps:
 * Re-build prefabs
 * Re-build enemy spawner
 
