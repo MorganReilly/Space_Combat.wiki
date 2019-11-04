@@ -38,6 +38,13 @@ Designed my own sprites and glad I did because I'm after finding a lot of bugs a
 Next Steps:
 * Build remaining sprites
 
+Entry 6 - Week 9 - 4 November 2019:
+Have fully designed the sprites. Still have the same functionality code but the plan is to start from a better base level this time and to get a single playable level. Need to redo the prefabs but need to look at refactoring some of the code first.
+
+Next Steps:
+* Re-build prefabs
+* Re-build enemy spawner
+
 # Entry X - Week N - Day Month 2019:
 Some text here to replace with an entry...
 
