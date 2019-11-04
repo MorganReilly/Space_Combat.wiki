@@ -24,6 +24,14 @@ Small update this morning. Spent about 3 to 4 hours debugging between last night
 * Tag each item correctly
 * Implement fix for collision with enemy spaceship
 
+# Entry 4 - Week 9 - 4 November 2019:
+Spent a lot of time away from this project trying to get other projects done. Don't have as much time as I would like to work on everything, especially due to having to work weekends and 1 day per week. Currently working on adding some UI stuff. Will be working on this heavily for the week so hoping I can get some form of start to finish prototype done for the deadline. Mark has sent audio but no sprites. Also, I re-read his document and there is no mention as to how many enemies spawn per round or how long the rounds are... Will need to design my own implementation for this.
+
+### Next Steps:
+* More UI
+* Collision
+* Full prototype in work
+
 # Entry X - Week N - Day Month 2019:
 Some text here to replace with an entry...
 
