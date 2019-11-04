@@ -32,6 +32,12 @@ Spent a lot of time away from this project trying to get other projects done. Do
 * Collision
 * Full prototype in work
 
+Entry 5 - Week 9 - 4 November 2019:
+Designed my own sprites and glad I did because I'm after finding a lot of bugs after I implemented them. Building up a new level from the ground up because I feel the code base can be better. I think I could abstract things more and I also need to get used to pre-fabing everything I use. 
+
+Next Steps:
+* Build remaining sprites
+
 # Entry X - Week N - Day Month 2019:
 Some text here to replace with an entry...
 
