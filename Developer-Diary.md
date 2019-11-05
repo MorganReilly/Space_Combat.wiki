@@ -1,11 +1,44 @@
-# Entry 1 - Week 5 - 7 October 2019:
-First entry to developer diary. Code development started last week but have since created a new project. May need to create a new one again, still getting used to Unity development and finding that some of the things I've done can be done far better. 
-Currently following a tutorial for a basic horizontal shooter which I'm slightly modifying for it to be vertical. I reckon the foundation of Marks game can be built with this.
+# Entry X - Week N - Day Month 2019:
+Some text here to replace with an entry...
 
 ### Next Steps:
-* Begin work on sprites for Ultan (need to figure out how to make sprites first...)
-* Continue where left off with tutorial (Self-note: 29:00 --> https://www.youtube.com/watch?v=XCOTK-a-1cc)
-* Get in touch with Mark about sprites for game I am currently developing. 
+* Text
+* Text
+
+# Entry 7 - Week 9 - 4 November 2019:
+Starting from ground up again. Better testing planned. Background is implemented and generic one is prefabbed. Also changed the order of entries to newest to oldest.
+
+### Next Steps:
+* Add player - Shoot + deal damage
+* Add enemy - take damage
+
+# Entry 6 - Week 9 - 4 November 2019:
+Have fully designed the sprites. Still have the same functionality code but the plan is to start from a better base level this time and to get a single playable level. Need to redo the prefabs but need to look at refactoring some of the code first.
+
+### Next Steps:
+* Re-build prefabs
+* Re-build enemy spawner
+
+# Entry 5 - Week 9 - 4 November 2019:
+Designed my own sprites and glad I did because I'm after finding a lot of bugs after I implemented them. Building up a new level from the ground up because I feel the code base can be better. I think I could abstract things more and I also need to get used to pre-fabing everything I use. 
+
+### Next Steps:
+* Build remaining sprites
+
+# Entry 4 - Week 9 - 4 November 2019:
+Spent a lot of time away from this project trying to get other projects done. Don't have as much time as I would like to work on everything, especially due to having to work weekends and 1 day per week. Currently working on adding some UI stuff. Will be working on this heavily for the week so hoping I can get some form of start to finish prototype done for the deadline. Mark has sent audio but no sprites. Also, I re-read his document and there is no mention as to how many enemies spawn per round or how long the rounds are... Will need to design my own implementation for this.
+
+### Next Steps:
+* More UI
+* Collision
+* Full prototype in work
+
+# Entry 3 - Week 6 - 15 October 2019:
+Small update this morning. Spent about 3 to 4 hours debugging between last night and this morning and found my issue. I wrote code for collision but couldn't understand why the enemy spaceship wouldn't enter game-play but the asteroid would. It turns out I may have a tagging issue. When the enemy spaceship spawns it seems to collide with it's own bullet, which means it's out of the game pretty much at spawn. I need to re-evaluate how I want things tagged and go from there.
+
+### Next Steps:
+* Tag each item correctly
+* Implement fix for collision with enemy spaceship
 
 # Entry 2 - Week 6 - 14 October 2019:
 Have been in touch with both developers involved in project. Ultan has requested a small change for my game in that when the game reaches a certain round the background and music changes. I quite like this change and kinda kicked myself for not thinking of it. Am currently in the process of developing the sprites for him. I have no current changes for Marks game as I am still in basic development of it. Have been in touch about sprites but still no rush. (Note: Have conversations stored in WhatsApp in-case proof on contact is necessary)
@@ -17,38 +50,11 @@ As for current game development.
 * Fix collision
 * Score + Health
 
-# Entry 3 - Week 6 - 15 October 2019:
-Small update this morning. Spent about 3 to 4 hours debugging between last night and this morning and found my issue. I wrote code for collision but couldn't understand why the enemy spaceship wouldn't enter game-play but the asteroid would. It turns out I may have a tagging issue. When the enemy spaceship spawns it seems to collide with it's own bullet, which means it's out of the game pretty much at spawn. I need to re-evaluate how I want things tagged and go from there.
+# Entry 1 - Week 5 - 7 October 2019:
+First entry to developer diary. Code development started last week but have since created a new project. May need to create a new one again, still getting used to Unity development and finding that some of the things I've done can be done far better. 
+Currently following a tutorial for a basic horizontal shooter which I'm slightly modifying for it to be vertical. I reckon the foundation of Marks game can be built with this.
 
 ### Next Steps:
-* Tag each item correctly
-* Implement fix for collision with enemy spaceship
-
-# Entry 4 - Week 9 - 4 November 2019:
-Spent a lot of time away from this project trying to get other projects done. Don't have as much time as I would like to work on everything, especially due to having to work weekends and 1 day per week. Currently working on adding some UI stuff. Will be working on this heavily for the week so hoping I can get some form of start to finish prototype done for the deadline. Mark has sent audio but no sprites. Also, I re-read his document and there is no mention as to how many enemies spawn per round or how long the rounds are... Will need to design my own implementation for this.
-
-### Next Steps:
-* More UI
-* Collision
-* Full prototype in work
-
-# Entry 5 - Week 9 - 4 November 2019:
-Designed my own sprites and glad I did because I'm after finding a lot of bugs after I implemented them. Building up a new level from the ground up because I feel the code base can be better. I think I could abstract things more and I also need to get used to pre-fabing everything I use. 
-
-### Next Steps:
-* Build remaining sprites
-
-# Entry 6 - Week 9 - 4 November 2019:
-Have fully designed the sprites. Still have the same functionality code but the plan is to start from a better base level this time and to get a single playable level. Need to redo the prefabs but need to look at refactoring some of the code first.
-
-### Next Steps:
-* Re-build prefabs
-* Re-build enemy spawner
-
-# Entry X - Week N - Day Month 2019:
-Some text here to replace with an entry...
-
-### Next Steps:
-* Text
-* Text
-
+* Begin work on sprites for Ultan (need to figure out how to make sprites first...)
+* Continue where left off with tutorial (Self-note: 29:00 --> https://www.youtube.com/watch?v=XCOTK-a-1cc)
+* Get in touch with Mark about sprites for game I am currently developing. 
