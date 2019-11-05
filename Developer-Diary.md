@@ -5,6 +5,12 @@ Some text here to replace with an entry...
 * Text
 * Text
 
+# Entry 8 - Week 9 - 5 November 2019:
+Sent sprites to Mark for his game, awaiting feedback. Managed to make a mess of my development environment for Unity so naturally all development is halted until this is fixed. Shouldn't take too long. 
+
+### Next Steps:
+* Fix Unity
+
 # Entry 7 - Week 9 - 4 November 2019:
 Starting from ground up again. Better testing planned. Background is implemented and generic one is prefabbed. Also changed the order of entries to newest to oldest.
 
