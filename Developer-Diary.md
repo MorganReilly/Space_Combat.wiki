@@ -5,6 +5,12 @@ Some text here to replace with an entry...
 * Text
 * Text
 
+# Entry 9 - Week 9 - 5 November 2019:
+Mark liked the sprites and have agreed to go forward with them. Development environment fixed, mountain of a mole-hill... Added better collision detection but is still in early phases. Added player damage, can now abstract and add to enemies.
+
+### Next Steps:
+* Continuing work on collision and destruction
+
 # Entry 8 - Week 9 - 5 November 2019:
 Sent sprites to Mark for his game, awaiting feedback. Managed to make a mess of my development environment for Unity so naturally all development is halted until this is fixed. Shouldn't take too long. 
 
