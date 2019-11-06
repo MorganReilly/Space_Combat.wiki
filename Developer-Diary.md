@@ -5,6 +5,9 @@ Some text here to replace with an entry...
 * Text
 * Text
 
+# Entry 10 - Week 9 - 6 November 2019:
+Got it so the player can now respawn if they are killed. Need to implement a life system, shouldn't be too hard.
+
 # Entry 9 - Week 9 - 5 November 2019:
 Mark liked the sprites and have agreed to go forward with them. Development environment fixed, mountain of a mole-hill... Added better collision detection but is still in early phases. Added player damage, can now abstract and add to enemies.
 
