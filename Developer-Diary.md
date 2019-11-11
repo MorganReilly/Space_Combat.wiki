@@ -6,7 +6,7 @@ Some text here to replace with an entry...
 * Text
 
 # Entry 11 - Week 10 - Sunday November 2019:
-Good chunk of work done. Fixed the minor GUI issue with the status bar so now both player and enemy have that aspect working. Implemented a wave spawner and round system. 
+Fixed the minor GUI issue with the status bar so now both player and enemy have that aspect working. Implemented a wave spawner and round system. 
 
 ### Next Steps:
 * Main Menu
