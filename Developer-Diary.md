@@ -5,6 +5,9 @@ Some text here to replace with an entry...
 * Text
 * Text
 
+# Entry 12 - Week 10 - Monday November 2019:
+Currently working on getting the round and wave UI working. Animation is proving to be fairly tedious...
+
 # Entry 11 - Week 10 - Sunday November 2019:
 Fixed the minor GUI issue with the status bar so now both player and enemy have that aspect working. Implemented a wave spawner and round system. 
 
