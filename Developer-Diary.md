@@ -5,6 +5,15 @@ Some text here to replace with an entry...
 * Text
 * Text
 
+# Entry 11 - Week 10 - Sunday November 2019:
+Good chunk of work done. Fixed the minor GUI issue with the status bar so now both player and enemy have that aspect working. Implemented a wave spawner and round system. 
+
+### Next Steps:
+* Main Menu
+* More GUI
+* Flesh out round ideas
+* Begin work on creating prefabs of all sprites
+
 # Entry 10 - Week 9 - 6 November 2019:
 Got it so the player can now respawn if they are killed. Need to implement a life system, shouldn't be too hard.
 
