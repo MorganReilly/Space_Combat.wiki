@@ -5,13 +5,17 @@ Some text here to replace with an entry...
 * Text
 * Text
 
-# Entry 13 - Week 10 - Wednesday November 2019:
+# Entry 14 - Week 13 - 6 December 2019:
+Discussed with Mark about the game design, have a few ideas for points and score that differs from his document. 
+Have made a main menu. Want to make a settings menu and add some more in game UI elements.
+
+# Entry 13 - Week 10 - 13 November 2019:
 Met with Mark today, he quite likes the direction the game is going and was please to see the prototype. Need to apply myself to the remainder of the projects so this will be parked for a while.
 
-# Entry 12 - Week 10 - Monday November 2019:
+# Entry 12 - Week 10 - 11 November 2019:
 Currently working on getting the round and wave UI working. Animation is proving to be fairly tedious... Got it working but it's a little buggy
 
-# Entry 11 - Week 10 - Sunday November 2019:
+# Entry 11 - Week 10 - 10 November 2019:
 Fixed the minor GUI issue with the status bar so now both player and enemy have that aspect working. Implemented a wave spawner and round system. 
 
 ### Next Steps:
