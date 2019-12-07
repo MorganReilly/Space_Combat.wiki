@@ -5,6 +5,9 @@ Some text here to replace with an entry...
 * Text
 * Text
 
+# Entry 15 - Week 13 - 7 December 2019:
+Created prefabs of all the different types of enemies. Shooting is still an issue. Added a score counter.
+
 # Entry 14 - Week 13 - 6 December 2019:
 Discussed with Mark about the game design, have a few ideas for points and score that differs from his document. 
 Have made a main menu. Want to make a settings menu and add some more in game UI elements.
