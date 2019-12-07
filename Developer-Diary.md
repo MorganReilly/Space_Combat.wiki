@@ -5,6 +5,9 @@ Some text here to replace with an entry...
 * Text
 * Text
 
+# Entry X - Week 14 - 7 December 2019:
+Added some sound into the game: shooting sounds, menu and main game-play music. Having issue trying to add in sound for when the enemy is destroyed.
+
 # Entry 15 - Week 13 - 7 December 2019:
 Created prefabs of all the different types of enemies. Shooting is still an issue. Added a score counter.
 
