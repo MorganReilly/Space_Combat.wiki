@@ -5,6 +5,14 @@ Some text here to replace with an entry...
 * Text
 * Text
 
+# Entry 17 - Week 14 - 9 December 2019:
+Went about making the 6 levels that Mark wanted. This almost resulted in disaster. I copied in a new image with a the same name and unity shit the bed. It completely broke the editor and I got a 'guild is uninitialised' error. After about 2 hours of trying to sort out the meta-data and other subsequent bits I needed I finally have the levels implemented with their respective backgrounds. Gonna modify the waves now to add the difficulty.
+
+### Next Steps:
+* Mobile
+* Store Score -- Might not get that done
+* Enemy shooting -- This is still yet to be done
+
 # Entry 16 - Week 14 - 7 December 2019:
 Added some sound into the game: shooting sounds, menu and main game-play music. Having issue trying to add in sound for when the enemy is destroyed.
 
