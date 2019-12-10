@@ -5,8 +5,16 @@ Some text here to replace with an entry...
 * Text
 * Text
 
+# Entry 19 - Week 14 - 10 December 2019:
+Have implemented an audio slider which works quite well in the settings page. Think Mark just wanted an all inclusive thing, the doc looks that way anyway (Where sound and music are on the one control).. will ask him tomorrow. Have also implemented this into the pause menus on each scene but haven't fully tested it, think it's a little buggy but it works so I might just have to leave it as is.
+Want to add a control scheme and some text to the settings but I think that's his game done.
+I won't have time to implement some of his features such as an upgrade screen and my current points system doesn't actually do anything but need to move on with other assignments.
+
+### Next Steps:
+* Wrap up and finalise
+
 # Entry 18 - Week 14 - 10 December 2019:
-with the help of a classmate I was able to get the shooting working for enemies. Did some restructuring on the enemies health, speed and firerate.
+With the help of a classmate I was able to get the shooting working for enemies. Did some restructuring on the enemies health, speed and firerate.
 Implemented a pause menu but has a few bugs, working on a fix. Want to get the settings menu working also.
 
 # Entry 17 - Week 14 - 9 December 2019:
