@@ -5,6 +5,10 @@ Some text here to replace with an entry...
 * Text
 * Text
 
+# Entry 18 - Week 14 - 10 December 2019:
+with the help of a classmate I was able to get the shooting working for enemies. Did some restructuring on the enemies health, speed and firerate.
+Implemented a pause menu but has a few bugs, working on a fix. Want to get the settings menu working also.
+
 # Entry 17 - Week 14 - 9 December 2019:
 Went about making the 6 levels that Mark wanted. This almost resulted in disaster. I copied in a new image with a the same name and unity shit the bed. It completely broke the editor and I got a 'guild is uninitialised' error. After about 2 hours of trying to sort out the meta-data and other subsequent bits I needed I finally have the levels implemented with their respective backgrounds. Gonna modify the waves now to add the difficulty.
 Sound is proving to be a pain also, but working on it.
