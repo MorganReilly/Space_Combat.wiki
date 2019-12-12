@@ -1,9 +1,5 @@
-# Entry X - Week N - Day Month 2019:
-Some text here to replace with an entry...
-
-### Next Steps:
-* Text
-* Text
+# Entry 20 - Week 14 - 12 December 2019:
+This is my final entry to the developer diary. I have commented my code, included references, and removed some redundant code. This project was interesting and, as much as I was against the idea of not doing my own game, I ended up quite liking it. I just hope my submission is fine and I've met the requirements of the project. The only thing I was unable to include were the meetings Mark and I had, as they were mostly through spoken word after class. Now onto the next submission... 
 
 # Entry 19 - Week 14 - 10 December 2019:
 Have implemented an audio slider which works quite well in the settings page. Think Mark just wanted an all inclusive thing, the doc looks that way anyway (Where sound and music are on the one control).. will ask him tomorrow. Have also implemented this into the pause menus on each scene but haven't fully tested it, think it's a little buggy but it works so I might just have to leave it as is.
